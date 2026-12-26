@@ -250,8 +250,8 @@ $$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|
 .progressBar-1T6LYX,
 .mediaBarWrapper_f7877e .mediaBarGrabber_f7877e,
 .mediaBarProgress_f7877e,
-.mediaBarProgress_f7877e::after,
-.mediaBarProgress_f7877e::before {
+.mediaBarProgress_f7877e,
+.mediaBarProgress_f7877e {
   background-color: var(--orangeplus-sec);
 }
 .mediaBarInteraction_f7877e:hover .mediaBarGrabber_f7877e {
