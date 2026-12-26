@@ -1,0 +1,76 @@
+/**
+ * @name Orange+
+ * @version 0.1 beta
+ * @description Standalone dark Discord theme with orange accents
+ * @author Piu
+ * @source https://github.com/Piuqq/Themes/blob/main/Orangeplus.css
+ */
+/*
+ $$$$$$\  $$$$$$$\   $$$$$$\  $$\   $$\  $$$$$$\  $$$$$$$$\             
+$$  __$$\ $$  __$$\ $$  __$$\ $$$\  $$ |$$  __$$\ $$  _____|            
+$$ /  $$ |$$ |  $$ |$$ /  $$ |$$$$\ $$ |$$ /  \__|$$ |          $$\     
+$$ |  $$ |$$$$$$$  |$$$$$$$$ |$$ $$\$$ |$$ |$$$$\ $$$$$\      $$$$$$\   
+$$ |  $$ |$$  __$$< $$  __$$ |$$ \$$$$ |$$ |\_$$ |$$  __|     \_$$ _|   
+$$ |  $$ |$$ |  $$ |$$ |  $$ |$$ |\$$$ |$$ |  $$ |$$ |          \__|    
+ $$$$$$  |$$ |  $$ |$$ |  $$ |$$ | \$$ |\$$$$$$  |$$$$$$$$\             
+ \______/ \__|  \__|\__|  \__|\__|  \__| \______/ \________|
+*/
+
+:root {
+  --orangeplus-bg: #181818;
+  --orangeplus-bg2: #242424;
+  --orangeplus-surface: #2e2e2e;
+  --orangeplus-sec: #ff7b00;
+  --orangeplus-sec-hover: #e06c00;
+  --orangeplus-links: #ff9436;
+  --orangeplus-home-icon: url("https://i.vgy.me/qUz1dC.png");
+
+  /* Watermarks Filters */
+  --watermark-filter-invert: 0%;
+  --watermark-filter-sepia: 50%;
+  --watermark-filter-saturate: 3000%;
+  --watermark-filter-hue-rotate: 25deg;
+  --watermark-filter-brightness: 85%;
+  --watermark-filter-contrast: 150%;
+
+  /* Discord Shit */
+  --background-primary: var(--orangeplus-bg) !important;
+  --background-secondary: var(--orangeplus-bg2) !important;
+  --background-secondary-alt: var(--orangeplus-surface) !important;
+  --background-tertiary: var(--orangeplus-bg) !important;
+  --background-floating: var(--orangeplus-surface) !important;
+
+  --brand-experiment: var(--orangeplus-sec) !important;
+  --brand-experiment-560: var(--orangeplus-sec-hover) !important;
+  --text-link: var(--orangeplus-links) !important;
+  --control-brand-foreground: var(--orangeplus-sec) !important;
+  --mention-foreground: var(--orangeplus-sec) !important;
+  --mention-background: color-mix(in srgb, var(--orangeplus-sec) 18%, transparent) !important;
+}
+
+/* Buttons and others */
+[class*="lookFilled"][class*="colorBrand"],
+button[class*="primary"] {
+  background-color: var(--orangeplus-sec) !important;
+  color: #111111 !important;
+}
+
+[class*="lookFilled"][class*="colorBrand"]:hover,
+button[class*="primary"]:hover {
+  background-color: var(--orangeplus-sec-hover) !important;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--orangeplus-sec) 35%, transparent) !important;
+}
+
+/* Home Icon */
+[class*="tutorialContainer"] [class*="childWrapper"] svg {
+  display: none;
+}
+
+[class*="tutorialContainer"] [class*="childWrapper"] {
+  background-image: var(--orangeplus-home-icon);
+  background-size: cover;
+  background-position: center;
+}
