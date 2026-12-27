@@ -45,3 +45,10 @@
   background: var(--orangeplus-sec);
   color: #000;
 }
+
+/* */
+:root, .theme-dark, .theme-light {
+  --font-primary: var(--orangeplus-font) !important;
+  --font-display: var(--orangeplus-font) !important;
+  --font-headline: var(--orangeplus-font) !important;
+}
