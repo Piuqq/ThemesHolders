@@ -11,7 +11,7 @@
 
 /* */
 [data-list-item-id="guildsnav___home"] [class*="childWrapper_"] {
-  background: var(--orangeplus-home-icon) center / 70% no-repeat;
+  background: var(--orangeplus-home-icon) center / contain no-repeat;
 }
 
 [data-list-item-id="guildsnav___home"] [class*="childWrapper_"] svg {
