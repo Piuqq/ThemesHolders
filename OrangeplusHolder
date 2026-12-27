@@ -1,0 +1,36 @@
+/* */
+.theme-dark {
+  --background-base-lowest: var(--orangeplus-bg) !important;
+  --background-base-lower: var(--orangeplus-bg2) !important;
+  --background-base-low: var(--orangeplus-bg) !important;
+  --background-surface-high: var(--orangeplus-bg2) !important;
+  --text-link: var(--orangeplus-links) !important;
+  --brand-500: var(--orangeplus-sec) !important;
+  --brand-560: var(--orangeplus-sec) !important;
+}
+
+/* */
+[data-list-item-id="guildsnav___home"] [class*="childWrapper_"] {
+  background: var(--orangeplus-home-icon) center / 70% no-repeat;
+}
+
+[data-list-item-id="guildsnav___home"] [class*="childWrapper_"] svg {
+  opacity: 0;
+}
+
+/* */
+[class*="channelTextArea_"] {
+  border: 1px solid var(--orangeplus-sec);
+  border-radius: 10px;
+}
+
+/* */
+::-webkit-scrollbar-thumb {
+  background-color: var(--orangeplus-sec) !important;
+}
+
+/* */
+::selection {
+  background: var(--orangeplus-sec);
+  color: #000;
+}
