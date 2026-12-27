@@ -31,10 +31,10 @@
 /* */
 #app-mount,
 #app-mount * {
-    color: #fff !important;
+    color: #000 !important;
     font-weight: 700 !important;
 }
 
 #app-mount ::placeholder {
-    color: #fff !important;
+    color: #000 !important;
 }
