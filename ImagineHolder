@@ -1,0 +1,29 @@
+/* background */
+[class*="appMount"] {
+    background: var(--orange-bg) center / cover no-repeat !important;
+}
+
+.theme-dark,
+.theme-light,
+.visual-refresh {
+    --background-primary: transparent !important;
+    --background-secondary: transparent !important;
+    --background-secondary-alt: transparent !important;
+    --background-tertiary: transparent !important;
+    --background-base-lowest: transparent !important;
+    --background-base-lower: transparent !important;
+    --background-base-low: transparent !important;
+    --bg-overlay-chat: transparent !important;
+    --chat-background-default: transparent !important;
+}
+
+[class*="bg_"],
+[class*="app_"],
+[class*="layers_"] > [class*="layer_"],
+[class*="chat_"],
+[class*="chatContent_"],
+[class*="container_"][class*="themed_"],
+[class*="members_"],
+[class*="sidebar_"] {
+    background: transparent !important;
+}
