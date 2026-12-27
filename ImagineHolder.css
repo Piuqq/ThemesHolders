@@ -27,3 +27,14 @@
 [class*="sidebar_"] {
     background: transparent !important;
 }
+
+/* */
+#app-mount,
+#app-mount * {
+    color: #fff !important;
+    font-weight: 700 !important;
+}
+
+#app-mount ::placeholder {
+    color: #fff !important;
+}
